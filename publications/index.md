@@ -42,6 +42,8 @@ comments: false
 3. 横山 昌平, 太田 学, 片山 薫, 石川 博, "ブランチ機能付き版管理に適した木構造のラベリング手法", 日本データベース学会論文誌(DBSJ Letters), Vol.2, No.1, pp.91-94, 2003.05.
 
 ## 国際会議
+1. Affandy Fahrizain, Satya Abdul Halim Bahtiar, Shohei Yokoyama, "Joint Category-Country Relevance for Geo-Aware Text-to-Image Retrieval", The 18th International Conference on Management of Digital EcoSystems (MEDES'26), Coruña, Spain, 2026.11.23-26
+1. Satya Abdul Halim Bahtiar, Affandy Fahrizain, Shohei Yokoyama, "Proxy Strength Score: A Composite Framework for Emotion Keyword Assessment", The 18th International Conference on Management of Digital EcoSystems (MEDES'26), Coruña, Spain, 2026.11.23-26
 1. Junyu Xiao, Shohei Yokoyama, "Enhancing Temporal Stability in Small Object Detection:
 A Post-processing Approach for YOLOv8", 21st International Conference on Computer Vision Theory and Applications (VISAPP2026), Marbella, Spain, 2026.3.9-11
 1. Eiki Soeta, Shohei Yokoyama, "EmojiMap: Toward Multi-Feature Geographic Visualization with Social Media Data", The 17th International Conference on Management of Digital EcoSystems (MEDES'25), Ho Chi Minh, Viet Nam, 2025.11.25
